@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1220;
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #e6edf3;
+  --muted: rgba(230, 237, 243, 0.7);
+}
+
+body {
+  color: var(--text);
+  background: var(--bg);
+}
